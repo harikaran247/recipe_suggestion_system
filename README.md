@@ -1,92 +1,122 @@
-# 🍽️ Recipe Suggestion System
+# 🍽️ Smart Recipe Management System
 
-A modern Full Stack Recipe Management System built with **React, Node.js, Express, and MongoDB** that helps users discover, manage, and organize recipes. The application includes a Smart Pantry, AI-like Recipe Recommendation System, Favorites, and a dedicated Admin Dashboard.
+A full-stack **Smart Recipe Management System** built using the **MERN Stack** that helps users discover, manage, and organize recipes with an intelligent pantry-based recommendation system. The application also includes favorites management, user authentication, image uploads, and a separate Admin Dashboard for monitoring the platform.
 
 ---
 
-## 📌 Features
+## 🚀 Features
 
-### 👤 User Authentication
-- User Registration & Login
-- JWT Authentication
-- Protected Routes
+### 👤 User Features
 
-### 🍲 Recipe Management
+- User Registration & Login (JWT Authentication)
+- Secure Password Encryption
 - Add New Recipes
-- Browse All Recipes
-- View Recipe Details
-- Manage Personal Recipes
 - Upload Recipe Images
-
-### ❤️ Favorites
-- Save Favorite Recipes
-- View Favorite Recipes
+- View All Recipes
+- View Recipe Details
+- Edit Own Recipes
+- Delete Own Recipes
+- Search Recipes
+- Filter Recipes by Category
+- Favorite Recipes
 - Remove Favorites
-
-### 🥕 Smart Pantry
-- Add Pantry Ingredients
-- Track Ingredient Quantity
-- Monitor Expiry Dates
-- Edit & Delete Pantry Items
-
-### 🤖 Smart AI-like Recipe Recommendation
-Instead of using external AI APIs, the system intelligently recommends recipes using an internal ingredient matching algorithm.
-
-Features:
-- Ingredient Matching
-- Match Percentage
-- Best Match Label
-- Missing Ingredients
-- Matched Ingredients
-- "You Can Cook This Now" Suggestions
-- Smart Recommendation Summary
-
-### 👨‍💼 Admin Dashboard
-- View Total Users
-- View Total Recipes
-- View Total Favorites
-- Monitor Recent Activity
-- System Statistics
+- Smart Pantry Management
+- Pantry Expiry Tracking
+- AI-like Recipe Recommendation System
+- Match Percentage for Recommended Recipes
+- Shows Missing Ingredients
+- Displays Best Match / Good Match Labels
+- Personalized Recipe Suggestions
+- Responsive Modern UI
 
 ---
 
-# 🛠 Tech Stack
+### 🤖 AI-like Recommendation System
 
-## Frontend
-- React (Vite)
+The application includes an intelligent recommendation engine without using paid AI APIs.
+
+Features include:
+
+- Pantry-based recipe suggestions
+- Ingredient matching algorithm
+- Match percentage calculation
+- Best Match highlighting
+- Missing ingredient detection
+- Smart recommendation summary
+- Top recommended recipes
+- Dynamic suggestion cards
+
+---
+
+### 🛠️ Admin Dashboard
+
+A dedicated Admin Dashboard is available.
+
+Only a predefined admin email can access this dashboard.
+
+Admin Features:
+
+- Dashboard Statistics
+- Total Users
+- Total Recipes
+- Total Favorites
+- User Management
+- View Registered Users
+- View User Activities
+- View Recently Added Recipes
+- Monitor Application Data
+- Professional Dashboard UI
+
+---
+
+## 💻 Tech Stack
+
+### Frontend
+
+- React.js
 - React Router
 - Axios
 - CSS
+- React Icons
 
-## Backend
+### Backend
+
 - Node.js
 - Express.js
 - JWT Authentication
+- Multer
 
-## Database
+### Database
+
 - MongoDB
 - Mongoose
 
+### Other Tools
+
+- Git
+- GitHub
+- VS Code
+
 ---
 
-# 📂 Project Structure
+## 📂 Project Structure
 
 ```
-recipe_suggestion_system/
+recipe_suggestion_system
 │
-├── client/
-│   ├── src/
-│   ├── public/
+├── client
+│   ├── src
+│   ├── public
 │   └── package.json
 │
-├── server/
-│   ├── config/
-│   ├── controllers/
-│   ├── middleware/
-│   ├── models/
-│   ├── routes/
-│   ├── services/
-│   ├── uploads/
+├── server
+│   ├── config
+│   ├── controllers
+│   ├── middleware
+│   ├── models
+│   ├── routes
+│   ├── services
+│   ├── uploads
 │   └── server.js
 │
 ├── package.json
@@ -95,66 +125,48 @@ recipe_suggestion_system/
 
 ---
 
-# 🚀 Installation
+## ⚡ Installation
 
-## Clone Repository
+### Clone the Repository
 
 ```bash
 git clone https://github.com/harikaran247/recipe_suggestion_system.git
 ```
 
-## Navigate
+### Navigate into the Project
 
 ```bash
 cd recipe_suggestion_system
 ```
 
-## Install Dependencies
+### Install Dependencies
 
-### Root
+#### Backend
 
 ```bash
+cd server
 npm install
 ```
 
-### Client
+#### Frontend
 
 ```bash
-cd client
-npm install
-```
-
-### Server
-
-```bash
-cd ../server
+cd ../client
 npm install
 ```
 
 ---
 
-# ⚙️ Environment Variables
+## ▶️ Run the Project
 
-Create a `.env` file inside the **server** folder.
-
-```env
-MONGO_URI=your_mongodb_connection_string
-JWT_SECRET=your_secret_key
-PORT=5000
-```
-
----
-
-# ▶️ Run Project
-
-## Backend
+### Start Backend
 
 ```bash
 cd server
 npm start
 ```
 
-## Frontend
+### Start Frontend
 
 ```bash
 cd client
@@ -163,56 +175,82 @@ npm run dev
 
 ---
 
-# ✨ Smart Recommendation Workflow
+## 📸 Screenshots
 
-1. User adds pantry ingredients.
-2. System compares pantry ingredients with recipe ingredients.
-3. Calculates ingredient match percentage.
-4. Finds matched and missing ingredients.
-5. Displays recipes sorted by highest match.
-6. Highlights recipes that can be cooked immediately.
+Add screenshots here.
+
+Example:
+
+```
+Home Page
+
+Recipe Page
+
+Pantry
+
+AI Recommendation
+
+Favorites
+
+Admin Dashboard
+
+Recipe Details
+```
 
 ---
 
-# 📸 Screenshots
+## 🎯 Future Enhancements
 
-> Add screenshots of:
-
-- Home Page
-- Recipe List
-- Add Recipe
-- Pantry
-- Smart Recommendation
-- Favorites
-- Admin Dashboard
-
----
-
-# 📈 Future Improvements
-
-- Recipe Ratings & Reviews
-- Shopping List Generator
-- Meal Planner
+- Recipe Ratings
+- Recipe Reviews
 - Nutrition Information
-- Recipe Sharing
+- Meal Planner
+- Shopping List Generator
+- Email Notifications
 - Dark Mode
+- Recipe Sharing
+- AI Chat Assistant
 - Voice Search
-- Barcode Ingredient Scanner
+- Recipe Videos
+- Multi-language Support
 
 ---
 
-# 👨‍💻 Developer
+## 📈 Key Highlights
+
+- Full MERN Stack Application
+- JWT Authentication
+- MongoDB Database
+- REST API Architecture
+- Image Upload Support
+- Pantry Tracking
+- AI-like Recipe Recommendation
+- Favorites Management
+- Responsive Design
+- Separate Admin Dashboard
+- Clean UI/UX
+- Professional Project Structure
+
+---
+
+## 👨‍💻 Author
 
 **Harikaran J**
 
-B.Tech Information Technology
+GitHub:
+https://github.com/harikaran247
 
-Sri Eshwar College of Engineering
-
-GitHub: https://github.com/harikaran247
 
 ---
 
-# 📄 License
+## ⭐ Support
 
-This project is developed for educational and portfolio purposes.
+If you like this project,
+
+⭐ Star this repository on GitHub.
+
+---
+
+## 📜 License
+
+This project is created for educational and learning purposes.
